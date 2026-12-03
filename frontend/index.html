@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071b24">
+  <title>Sityog Hospital | CareQueue Smart Queue</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#" data-view="home"><span class="brand-mark">✚</span><span>Care<span>Queue</span><small>SMART HOSPITAL SYSTEM</small></span></a>
+  <nav id="publicNav"><a href="#services">Services</a><a href="#how">How it works</a><button class="btn btn-ghost" data-action="admin-login">Admin Login</button><button class="btn btn-primary" data-action="register">Patient Registration</button></nav>
+  <div id="userNav" class="hidden"><span id="navUser"></span><button class="btn btn-ghost" data-action="logout">Sign out</button></div>
+</header>
+<main>
+<section id="homeView" class="view">
+  <section class="hero">
+    <div class="hero-shade"></div>
+    <div class="hero-content">
+      <span class="eyebrow"><i></i> SITYOG HOSPITAL · AURANGABAD</span>
+      <h1>Your time matters.<br><em>Your care comes first.</em></h1>
+      <p>Book your hospital token, follow your queue in real time, and spend less time waiting.</p>
+      <div class="hero-actions"><button class="btn btn-primary btn-lg" data-action="register">Book an appointment <b>→</b></button><button class="btn btn-glass btn-lg" data-action="login">Track my token</button></div>
+      <div class="hero-proof"><span>✓ Simple booking</span><span>✓ Live queue status</span><span>✓ Clear wait estimates</span></div>
+    </div>
+    <div class="hero-count"><strong>01</strong><span>CARE THAT<br>RESPECTS YOUR TIME</span></div>
+    <div class="slide-dots"><button class="active" aria-label="Slide 1"></button><button aria-label="Slide 2"></button><button aria-label="Slide 3"></button></div>
+  </section>
+  <section class="trust-strip"><div><b>01</b><span>Book online<small>Choose your department</small></span></div><div><b>02</b><span>Get your token<small>Know your place in line</small></span></div><div><b>03</b><span>Arrive on time<small>Follow your live status</small></span></div></section>
+  <section id="services" class="section"><div class="section-head"><span class="eyebrow dark">CARE, MADE SIMPLER</span><h2>Everything you need.<br><em>All in one place.</em></h2><p>A smoother visit for patients and a clearer view for hospital teams.</p></div><div class="service-grid">
+    <article class="service-card"><div class="service-icon">▦</div><h3>Easy token booking</h3><p>Choose a department and request your place in the queue in a few steps.</p></article>
+    <article class="service-card"><div class="service-icon">◷</div><h3>Wait-time estimates</h3><p>See your queue position and an estimated waiting time.</p></article>
+    <article class="service-card"><div class="service-icon">⌁</div><h3>Queue updates</h3><p>Follow confirmation, calling and consultation status from your account.</p></article>
+  </div></section>
+  <section id="how" class="how-section"><div><span class="eyebrow dark">A BETTER VISIT STARTS HERE</span><h2>Less waiting.<br><em>More peace of mind.</em></h2><p>CareQueue connects patients and hospital staff through one simple queue experience.</p><button class="btn btn-primary" data-action="register">Get started <b>→</b></button></div><div class="how-photo"></div></section>
+</section>
+
+<section id="authView" class="view hidden"><div class="auth-wrap"><div class="auth-art"><span class="eyebrow">WELCOME TO CAREQUEUE</span><h2>Better flow.<br><em>Better care.</em></h2><p>Your hospital visit, organised around you.</p></div><div class="auth-panel"><button class="back-link" data-action="home">← Back to home</button><div id="authForm"></div></div></div></section>
+
+<section id="patientView" class="view hidden dashboard"><aside class="sidebar"><div class="side-label">PATIENT SPACE</div><button class="side-link active" data-tab="patient-overview">▦ Overview</button><button class="side-link" data-tab="patient-book">＋ Book a token</button><button class="side-link" data-tab="patient-tickets">▤ My tickets</button><button class="side-link" data-tab="patient-notifications">♧ Notifications</button><div class="side-bottom"><span>Need help?</span><small>Contact the hospital reception.</small></div></aside><div class="dash-main"><div class="dash-heading"><div><span class="eyebrow dark">PATIENT PORTAL</span><h2 id="patientGreeting">Welcome</h2><p>Manage your visits and follow your queue.</p></div><span class="status-pill">● Account active</span></div><div id="patientContent"></div></div></section>
+
+<section id="adminView" class="view hidden dashboard admin-dashboard"><aside class="sidebar"><div class="side-label">HOSPITAL CONTROL</div><button class="side-link active" data-tab="admin-overview">▦ Overview</button><button class="side-link" data-tab="admin-queue">▤ Queue & tokens</button><button class="side-link" data-tab="admin-departments">▥ Departments</button><button class="side-link" data-tab="admin-patients">♙ Patients</button><div class="side-bottom"><span>ADMIN CONSOLE</span><small>Manage hospital queue operations.</small></div></aside><div class="dash-main"><div class="dash-heading"><div><span class="eyebrow dark">ADMINISTRATION</span><h2>Hospital dashboard</h2><p>Monitor departments, patients and live queue activity.</p></div><span class="admin-badge">✦ ADMIN ACCESS</span></div><div id="adminContent"></div></div></section>
+</main>
+<footer class="site-footer">
+  <div class="footer-hospital"><a class="brand footer-brand" href="#"><span class="brand-mark">✚</span><span>Care<span>Queue</span></span></a>
+    <div><h3>Sityog Hospital</h3><p>Growth Center, Jasoiya More, Aurangabad, Bihar – 824101</p><p>Phone: +91-9308392306 / 9102318888</p><p>Email: <a href="mailto:sityog@gmail.com">sityog@gmail.com</a></p></div>
+  </div>
+  <p>© 2026 CareQueue. Smart queue management prototype.</p><span>Designed for better patient experiences.</span>
+</footer>
+<div id="toast" class="toast" role="status"></div>
+<div id="modal" class="modal hidden"><div class="modal-card"><button class="modal-close" data-action="close-modal">×</button><div id="modalBody"></div></div></div>
+<script src="js/payment.js"></script>
+<script src="app.js"></script>
+</body></html>
